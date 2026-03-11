@@ -4,121 +4,157 @@
   box-sizing: border-box;
 }
 
-
 body {
-  /* Tipografía (Google Fonts) y tamaño base */
   font-family: 'Poppins', sans-serif;
-  font-size: 18px;
-
-  /* Aplicando la paleta: Fondo claro y texto oscuro para contraste */
+  font-size: 16px;
   background-color: #93BFB7;
   color: #2D3E40;
+  line-height: 1.6;
 }
 
-
-
+h1 {
+  font-weight: 700;
+  font-size: 2.5em;
+  margin-bottom: 30px;
+}
 
 h2 {
-  font-weight: 700;
-  color: #387373;
+  font-weight: 600;
+  color: #2D3E40;
+  margin-bottom: 20px;
+  font-size: 1.5em;
 }
 
-/*SELECTORES DE AGRUPACION*/
-header, footer {
+header {
   background-color: #2D3E40;
   color: #93BFB7;
-  /* Respiración del diseño: Arriba/Abajo y Derecha/Izquierda */
-  padding: 40px 20px;
+  padding: 60px 20px 40px;
   text-align: center;
 }
 
-
-
-
-section {
-  /* Dando aire a los contenidos */
-  padding: 40px 20px;
-  /* El truco mágico del centrado */
-  max-width: 800px;
-  margin: 0 auto;
+header h1 {
+  font-size: 2.2em;
 }
 
-/* Separando un poco las listas del texto */
-ul {
-  margin: 20px;
-}
-
-
-img {
-  height: auto;
-  width: 200px;
-  border-radius: 10px;
-  border: 5px solid #2D3E40;
-  /* Usando border para enmarcar la foto */
-  transition: transform 0.8s ease;
-}
-
-
-img:hover{
-  transform: scale(1.02); /* Efecto lupa del 5% */
-}
-
-
-
-footer {
-  text-align: center;
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 25px;
 }
 
 a {
   text-decoration: none;
-  color: #97A6A0;
-  font-weight: 600;
-  transition: background 1.9s linear;
-  /* Separando los botones entre sí */
-  
+  color: #93BFB7;
+  font-weight: 500;
+  font-size: 1em;
+  padding: 8px 0;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.3s ease, color 0.3s ease;
 }
 
 a:hover {
   color: #ffffff;
-  /* Destello blanco brillante al pasar el mouse */
-  background-color: aqua;
+  border-bottom: 2px solid #93BFB7;
 }
 
+main {
+  padding: 40px 20px;
+}
 
+section {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  padding: 0;
+}
 
-nav{
-  display: flex; /*CONTENEDOR FLEX*/
+#about {
+  display: flex;
   flex-direction: row;
-  justify-content: space-evenly; /*ALINEA LOS ELEMENTOS EN EL CENTRO DEL CONTENEDOR*/
-  gap: 10px;
-
+  align-items: center;
+  gap: 40px;
+  padding: 40px;
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  flex-wrap: wrap;
 }
 
+#about img {
+  width: 180px;
+  height: auto;
+  border-radius: 8px;
+  border: 3px solid #2D3E40;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
 
-.cards{
+#about img:hover {
+  transform: scale(1.05);
+}
+
+#about p {
+  flex: 1;
+  min-width: 250px;
+  font-size: 1.1em;
+  line-height: 1.8;
+}
+
+#container-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px 0px;
+}
+
+#container-cards section {
+  max-width: none;
+  margin: 0;
+  padding: 20px;
+}
+
+.cards {
   background-color: white;
-  padding: 10px;
-  border-radius: 10px;
-  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  padding: 30px 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cards:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.cards ul {
+  list-style: none;
+  margin: 0;
+}
+
+.cards li {
+  padding: 10px 0;
+  border-bottom: 1px solid #f0f0f0;
+  color: #2D3E40;
+}
+
+.cards li:last-child {
+  border-bottom: none;
+}
+
+footer {
+  background-color: #2D3E40;
+  color: #93BFB7;
+  padding: 30px 20px;
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.95em;
 }
 
 
-.cards:hover{
-    transform: translateY(-5px); /* Se eleva 5px */
-    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
-
-}
-
-#container-cards{
-  display: flex;
-  justify-content: center;
-  margin-bottom: 20px;
-}
 
 
-#about{
-  display: flex;
-  flex-direction: row;
-  
-  gap: 20px;
-}
+
+
