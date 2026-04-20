@@ -1,3 +1,14 @@
+/* =========================
+   MI PALETA DE COLORES
+   =========================
+   Primario:    #D97757  (naranja Claude)
+   Secundario:  #1F2937  (gris oscuro)
+   Fondo:       #FAF9F5  (crema suave)
+   Texto:       #2D2D2A  (casi negro)
+   Acento:      #F3EAD8  (crema cards)
+   ========================= */
+
+/* Reset básico */
 * {
   margin: 0;
   padding: 0;
@@ -5,156 +16,220 @@
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
-  font-size: 16px;
-  background-color: #93BFB7;
-  color: #2D3E40;
+  font-family: "Inter", sans-serif;
+  background-color: #faf9f5;
+  color: #2d2d2a;
   line-height: 1.6;
 }
 
-h1 {
-  font-weight: 700;
-  font-size: 2.5em;
-  margin-bottom: 30px;
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Space Grotesk", sans-serif;
 }
 
-h2 {
-  font-weight: 600;
-  color: #2D3E40;
-  margin-bottom: 20px;
-  font-size: 1.5em;
-}
-
+/* =========================
+   HEADER (Flexbox horizontal)
+   ========================= */
 header {
-  background-color: #2D3E40;
-  color: #93BFB7;
-  padding: 60px 20px 40px;
-  text-align: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #1f2937;
+  color: #faf9f5;
 }
 
 header h1 {
-  font-size: 2.2em;
+  font-size: 28px;
+  color: #d97757;
 }
 
 nav {
   display: flex;
-  flex-direction: row;
-  justify-content: center;
-  gap: 30px;
-  flex-wrap: wrap;
-  margin-top: 25px;
+  gap: 10px;
 }
 
-a {
+nav a {
+  color: #faf9f5;
   text-decoration: none;
-  color: #93BFB7;
+  padding: 8px 16px;
+  border-radius: 6px;
   font-weight: 500;
-  font-size: 1em;
-  padding: 8px 0;
-  border-bottom: 2px solid transparent;
-  transition: border-color 0.3s ease, color 0.3s ease;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-a:hover {
-  color: #ffffff;
-  border-bottom: 2px solid #93BFB7;
+nav a:hover {
+  background-color: #d97757;
+  color: #1f2937;
 }
 
+/* =========================
+   MAIN
+   ========================= */
 main {
+  max-width: 1000px;
+  margin: 0 auto;
   padding: 40px 20px;
 }
 
 section {
-  max-width: 900px;
-  margin: 0 auto 40px;
-  padding: 0;
+  padding: 40px 0;
 }
 
-#about {
+section h2 {
+  font-size: 28px;
+  margin-bottom: 24px;
+  color: #1f2937;
+  border-bottom: 3px solid #d97757;
+  padding-bottom: 8px;
+  display: inline-block;
+}
+
+/* =========================
+   ABOUT (Hero con Flexbox)
+   ========================= */
+.about {
   display: flex;
-  flex-direction: row;
   align-items: center;
   gap: 40px;
-  padding: 40px;
-  background-color: rgba(255, 255, 255, 0.3);
-  border-radius: 8px;
   flex-wrap: wrap;
 }
 
-#about img {
-  width: 180px;
-  height: auto;
-  border-radius: 8px;
-  border: 3px solid #2D3E40;
-  flex-shrink: 0;
+.profile-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #d97757;
   transition: transform 0.3s ease;
 }
 
-#about img:hover {
+.profile-img:hover {
   transform: scale(1.05);
 }
 
-#about p {
+.about-text {
   flex: 1;
-  min-width: 250px;
-  font-size: 1.1em;
-  line-height: 1.8;
+  min-width: 280px;
 }
 
-#container-cards {
-  display: flex;
-  flex-direction: column;
-  gap: 25px;
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 20px 0px;
+.about-text h2 {
+  margin-bottom: 16px;
 }
 
-#container-cards section {
-  max-width: none;
-  margin: 0;
-  padding: 20px;
+.about-text p {
+  font-size: 17px;
+  text-align: justify;
 }
 
+/* =========================
+   CARDS (Flexbox + gap)
+   ========================= */
 .cards {
-  background-color: white;
-  padding: 30px 25px;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: flex-start;
+}
+
+.card {
+  background-color: #f3ead8;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  width: 280px;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-.cards:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(217, 119, 87, 0.2);
 }
 
-.cards ul {
+.card h3 {
+  color: #d97757;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+/* =========================
+   LISTAS (Intereses)
+   ========================= */
+.lista {
   list-style: none;
-  margin: 0;
+  padding-left: 0;
 }
 
-.cards li {
-  padding: 10px 0;
-  border-bottom: 1px solid #f0f0f0;
-  color: #2D3E40;
+.lista li {
+  padding: 12px 20px;
+  background-color: #f3ead8;
+  border-left: 4px solid #d97757;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  transition: padding-left 0.3s ease, background-color 0.3s ease;
 }
 
-.cards li:last-child {
-  border-bottom: none;
+.lista li:hover {
+  padding-left: 28px;
+  background-color: #efdec1;
 }
 
+/* =========================
+   FOOTER (Desafío - 3 columnas Flexbox)
+   ========================= */
 footer {
-  background-color: #2D3E40;
-  color: #93BFB7;
-  padding: 30px 20px;
-  text-align: center;
+  background-color: #1f2937;
+  color: #faf9f5;
+  padding: 40px 20px 20px;
   margin-top: 40px;
-  font-size: 0.95em;
 }
 
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
 
+.footer-section {
+  flex: 1;
+  min-width: 200px;
+}
 
+.footer-section h4 {
+  color: #d97757;
+  margin-bottom: 12px;
+  font-size: 18px;
+}
 
+.footer-section p {
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #d1d5db;
+}
 
+.footer-section a {
+  display: block;
+  color: #d1d5db;
+  text-decoration: none;
+  padding: 4px 0;
+  transition: color 0.3s ease, padding-left 0.3s ease;
+}
 
+.footer-section a:hover {
+  color: #d97757;
+  padding-left: 6px;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  font-size: 14px;
+  color: #9ca3af;
+}
